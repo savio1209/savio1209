@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá! Me chamo Sávio 👋
 
-<!--
-**savio1209/savio1209** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Sou estudante de Análise e Desenvolvimento de Sistemas  
+💻 Estou em transição de carreira para a área da Tecnologia
 
-Here are some ideas to get you started:
+Tenho estudado **Python, lógica de programação, banco de dados e desenvolvimento de aplicações**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 Estou sempre aprendendo, praticando e construindo novos projetos!
+
+### 🛠️ Tecnologias que venho estudando:
+
+🐍 Python · C · SQL · HTML · CSS · JavaScript
+
+### 📫 Se quiser entrar em contato:
+
+[LinkedIn](https://www.linkedin.com/in/saviomirandarocha1209/) · [GitHub](https://github.com/savio1209)
